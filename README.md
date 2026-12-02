@@ -1,6 +1,6 @@
 # Cross-Dataset Crack Segmentation Benchmark
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/crack-seg-cross-dataset-benchmark/blob/main/notebooks/crack_benchmark_colab.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hmarslan234/crack-seg-cross-dataset-benchmark/blob/main/notebooks/crack_benchmark_colab.ipynb)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-blue.svg)](LICENSE)
 
 Code, splits and result files for the paper **Do Deep Crack Segmentation Models Generalize? A Leakage-Audited Cross-Dataset Benchmark for Pavement and Bridge Concrete Inspection**.
@@ -93,4 +93,4 @@ Code is released under the MIT License (see [LICENSE](LICENSE)). The datasets ar
 
 ## Contact
 
-Corresponding author: author.one@example.com
+Corresponding author: hmarslan234@gmail.com
