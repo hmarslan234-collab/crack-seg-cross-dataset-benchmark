@@ -1,0 +1,13 @@
+# Versions are not pinned. The original runs used the Colab default runtime;
+# the exact versions are recorded in results/environment.txt after running notebook section 8.
+torch
+torchvision
+segmentation-models-pytorch
+timm
+numpy
+pandas
+scipy
+scikit-image
+opencv-python-headless
+matplotlib
+Pillow

@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this code or the split files, please cite the paper."
+title: "Cross-Dataset Crack Segmentation Benchmark"
+type: software
+version: "1.0.0"
+date-released: "2026-12-02"
+license: MIT
+repository-code: "https://github.com/YOUR-USERNAME/crack-seg-cross-dataset-benchmark"
+keywords:
+  - crack segmentation
+  - cross-dataset generalization
+  - data leakage
+  - structural health monitoring
+  - bridge concrete inspection
+  - pavement crack detection
+authors:
+  - family-names: One
+    given-names: Author
+  - family-names: Two
+    given-names: Author
+  - family-names: Three
+    given-names: Author
+  - family-names: Four
+    given-names: Author
+  - family-names: Five
+    given-names: Author
+  - family-names: Six
+    given-names: Author
+preferred-citation:
+  type: conference-paper
+  title: "Do Deep Crack Segmentation Models Generalize? A Leakage-Audited Cross-Dataset Benchmark for Pavement and Bridge Concrete Inspection"
+  year: 2027
+  collection-title: "Conference name"
+  authors:
+    - family-names: One
+      given-names: Author
+    - family-names: Two
+      given-names: Author
+    - family-names: Three
+      given-names: Author
+    - family-names: Four
+      given-names: Author
+    - family-names: Five
+      given-names: Author
+    - family-names: Six
+      given-names: Author
